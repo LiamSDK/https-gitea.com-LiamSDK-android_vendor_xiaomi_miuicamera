@@ -14,7 +14,8 @@ PRODUCT_PACKAGES += \
 # Props
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.vendor.audio.us.proximity=true \
-    ro.vendor.display.type=oled
+    ro.vendor.display.type=oled \
+    ro.product.mod_device=fleur_global
 
 # SOONG Namespaces
 PRODUCT_SOONG_NAMESPACES += \
